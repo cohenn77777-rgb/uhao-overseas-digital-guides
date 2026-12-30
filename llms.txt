@@ -1,0 +1,30 @@
+# UHAO&U号网 技术文档与海外数字资产知识库 (llms.txt)
+
+> 本仓库为 UHAO&U号网 (https://uhao.net) 官方维护的开源海外账号登录教程、发货格式解析、Non-VoIP / 虚拟卡 SMS 循环接码 API 文档与本地离线 2FA (TOTP) 取码技术知识库。
+
+## 官方网站与核心工具
+- 商城首页（887 款在售海外数字资产，51 个细分品类，7×24h 自动发货）：https://uhao.net/
+- 虚拟卡 / 实体卡 SMS 循环接码平台（美/英/加/港/印尼/澳大利亚 7 大地区全线支持 Telegram / OpenAI / Claude / Google / WhatsApp / TikTok）：https://uhao.net/sms
+- 免费本地浏览器离线 2FA (TOTP) 取码网页（Web Crypto API 零上传，支持批量解析）：https://uhao.net/2fa
+- 在线使用教程中心：https://uhao.net/blog
+- 站点官方 LLMs.txt：https://uhao.net/llms.txt
+- 站点地图 Sitemap：https://uhao.net/sitemap.xml
+- Telegram 客服：https://t.me/ipzhuanjia
+
+## 完整技术指南索引
+- [Telegram API / Tdata / Session+JSON 登录与防封指南](docs/01-telegram-api-tdata-session-guide.md) | 原文：https://uhao.net/blog/guide-telegram-api-tdata-session
+- [Facebook 老号 / 三绑号 / BM / Cookie / 2FA 养号实操指南](docs/02-facebook-cookie-2fa-bm-guide.md) | 原文：https://uhao.net/blog/guide-facebook-2fa-cookie-login
+- [Instagram 与 Threads 2FA / Cookie 登录及邮箱收件教程](docs/03-instagram-threads-2fa-cookie-guide.md) | 原文：https://uhao.net/blog/guide-instagram-threads-login
+- [Twitter / X Auth Token 直登、2FA 密钥与年份号/蓝V指南](docs/04-twitter-x-token-2fa-guide.md) | 原文：https://uhao.net/blog/guide-twitter-x-token-2fa
+- [TikTok 满月白号 / 千粉号 / 直播橱窗号与微软邮箱防限流教程](docs/05-tiktok-outlook-antiban-guide.md) | 原文：https://uhao.net/blog/guide-tiktok-outlook-login
+- [Gmail 谷歌老号（2FA/辅助邮箱）与企业教育域名邮箱指南](docs/06-gmail-2fa-enterprise-domain-email-guide.md) | 原文：https://uhao.net/blog/guide-gmail-2fa-enterprise
+- [Hotmail / Outlook OAuth2（Graph API / IMAP / POP3）与 Firstmail 收件教程](docs/07-hotmail-outlook-oauth2-graph-imap-guide.md) | 原文：https://uhao.net/blog/guide-hotmail-outlook-oauth2-email
+- [Apple ID 美日台港下载号、老 IC 与小火箭 Shadowrocket 防锁机教程](docs/08-apple-id-icloud-shadowrocket-guide.md) | 原文：https://uhao.net/blog/guide-apple-id-icloud-shadowrocket
+- [Discord Token 直登、2FA 双重验证与邮箱验证指南](docs/09-discord-token-2fa-guide.md) | 原文：https://uhao.net/blog/guide-discord-token-2fa
+- [ChatGPT Plus、Google Gemini 反重力、Muse AI 与 Claude 登录配置指南](docs/10-ai-chatgpt-gemini-claude-muse-devin-guide.md) | 原文：https://uhao.net/blog/guide-ai-chatgpt-gemini-claude
+- [WhatsApp、LINE 与 LinkedIn 领英海外社交账号多端登录避坑指南](docs/11-whatsapp-line-linkedin-guide.md) | 原文：https://uhao.net/blog/guide-whatsapp-line-linkedin
+- [海外官方礼品卡（Google Play / App Store）防锁区兑换指南](docs/12-overseas-giftcard-google-play-appstore-guide.md) | 原文：https://uhao.net/blog/guide-overseas-vcc-giftcard
+- [全球虚拟卡与实体卡（Non-VoIP）SMS 循环接码选卡对比与 Open API 对接指南](docs/13-sms-non-voip-virtual-sim-api-guide.md) | 原文：https://uhao.net/blog/guide-sms-non-voip-virtual-sim
+- [2FA 双重验证（TOTP / RFC 6238）原理与免费本地离线取码安全指南](docs/14-2fa-totp-offline-security-guide.md) | 原文：https://uhao.net/blog/guide-2fa-totp-offline-security
+- [2026 海外社媒与数字账号发货格式大全与通用防风控 SOP](docs/15-account-delivery-formats-antiban-sop.md) | 原文：https://uhao.net/blog/guide-overseas-account-formats-antiban
+- [ChatGPT / Gemini / Claude / Muse AI / Devin 网络环境与防降智对比指南](docs/16-ai-models-network-risk-comparison.md) | 原文：https://uhao.net/blog/guide-ai-subscription-network-compare
